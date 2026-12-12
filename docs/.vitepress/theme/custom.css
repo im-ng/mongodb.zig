@@ -1,0 +1,33 @@
+/* Site-chrome tweaks shared by every page: the navbar shows the project
+   wordmark with a colored trailing dot. */
+
+/* Self-hosted fonts (docs/public/fonts/fonts.css): IBM Plex Sans for body,
+   JetBrains Mono for code and meta text, Bricolage Grotesque for headings. */
+:root {
+  --vp-font-family-base: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --vp-font-family-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* Headings use the display face to match the frontpage. */
+.vp-doc h1, .vp-doc h2, .vp-doc h3,
+.VPDoc h1, .VPDoc h2, .VPDoc h3,
+.VPNavBarTitle .title,
+.VPSidebarItem .text {
+  font-family: "Bricolage Grotesque", var(--vp-font-family-base);
+}
+
+/* Align the navbar wordmark with the footer wordmark. */
+.VPNavBarTitle .title {
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+/* Color the trailing dot of the wordmark. */
+.VPNavBarTitle .title .nav-dot {
+  color: #d9791f;
+}
+
+html.dark .VPNavBarTitle .title .nav-dot {
+  color: #eaa647;
+}
+
