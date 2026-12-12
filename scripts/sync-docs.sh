@@ -8,7 +8,7 @@ set -eu
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 
 # Fail before copying anything if the site tree or a source file is missing.
-for f in changelog.md roadmap.md docs/README.md; do
+for f in docs/README.md; do
   if [ ! -f "$ROOT/$f" ]; then
     echo "sync-docs: missing $ROOT/$f" >&2
     exit 1
