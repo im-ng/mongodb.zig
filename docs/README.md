@@ -120,7 +120,6 @@ sequenceDiagram
 | Understand the module layout and wire flow | [architecture](./architecture.md) |
 | Build, configure, run and troubleshoot | [operations](./operations.md) |
 | Change history | [changelog](./changelog.md) |
-| What is planned next | [roadmap](./roadmap.md) |
 
 > [!NOTE]
 > `changelog.md` and `roadmap.md` are historical notes at the repository root.
